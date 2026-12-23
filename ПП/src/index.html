@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantpedia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="nav-brand">
+            <img class="nav-logo" src="assets/logo.svg" alt="LOGO">
+            <p class="nav-title">Энциклопедия<br>комнатных растений</p>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li class="nav-link active"><a href="">Главная</a></li>
+                <li class="nav-link"><a href="catalog.html">Каталог растений</a></li>
+            </ul>
+        </nav>
+        <div class="nav-search">
+            <div class="true-nav-search">
+                <img src="assets/search.svg" alt="SEARCH">
+                <input placeholder="Поиск по сайту" type="text">
+            </div>
+        </div>
+        <button class="nav-burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+    <i class="burger-line"></i>
+    <i class="burger-line"></i>
+    <i class="burger-line"></i>
+</button>
+    </header>
+
+    <div class="main-section section">
+        <div class="main-text-wrapper">
+            <h6>БОТАНИЧЕСКИЙ СПРАВОЧНИК</h6>
+            <h1>Комнатные растения <span>от А до Я</span></h1>
+            <p>Найдите свое растение и узнайте, какой свет, полив и уход ему подходят</p>
+            <div class="main-search">
+                <img src="assets/search.svg" alt="SEARCH">
+                <input placeholder="Поиск по названию..." type="text">
+                <button>Найти</button>
+            </div>
+        </div>
+        <div class="main-image-wrapper">
+            <img src="assets/plants/monstera-deliciosa.png" alt="Monstera deliciosa">
+            <div class="main-image-label">
+                <h5>МОНСТЕРА ДЕЛИКАТЕСНАЯ</h5>
+                <p>Семейство Ароидных</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="about-section section">
+        <div class="about-info-wrapper">
+            <img src="assets/planticon.svg" alt="ICON">
+            <div class="about-text-wrapper plant-count-wrapper">
+                <h2>0</h2>
+                <p>растений в базе данных</p>
+            </div>
+        </div>
+        <hr>
+        <div class="about-info-wrapper">
+            <img src="assets/imgicon.svg" alt="ICON">
+            <div class="about-text-wrapper image-count-wrapper">
+                <h2>0</h2>
+                <p>изображений в базе данных</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="features-section section">
+        <h2>Чем мы отличаемся?</h2>
+        <div class="features-content-row">
+            <div class="features-content-wrapper">
+                <div class="features-content-header">
+                    <div class="features-image-wrapper">
+                        <img src="assets/bookicon.svg" alt="BOOK">
+                    </div>
+                    <h4>Достоверная информация</h4>
+                </div>
+                <p>Проверенные сведения о растениях и условиях их содержания.</p>
+            </div>
+            <div class="features-content-wrapper">
+                <div class="features-content-header">
+                    <div class="features-image-wrapper">
+                        <img src="assets/search.svg" alt="SEARCH">
+                    </div>                    
+                    <h4 class="desktop">Удобный поиск и фильтры</h4>
+                    <h4 class="mobile">Поиск и фильтры</h4>
+                </div>
+                <p>Ищите растения по названию или используйте фильтры.</p>
+            </div>
+            <div class="features-content-wrapper">
+                <div class="features-content-header">
+                    <div class="features-image-wrapper">
+                        <img src="assets/watericon.svg" alt="WATER">
+                    </div>                    
+                    <h4 class="desktop">Советы по уходу за растениями</h4>
+                    <h4 class="mobile">Советы по уходу</h4>
+                </div>
+                <p>Простые рекомендации для здоровых и красивых растений</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="popular-section section">
+        <div class="popular-section-header">
+            <h2>Популярные растения</h2>
+            <button class="popular-section-button">
+                <p>Перейти к каталогу</p>
+                <img src="assets/arrowright.svg" alt="ARROW POINTING RIGHT">
+            </button>
+        </div>
+        <div class="popular-content-row">
+            
+        </div>
+    </div>
+
+    <div class="family-section section">
+        <div class="family-text-wrapper">
+            <h2>Семейства комнатных растений</h2>
+            <p>Подберите растение по условиям у вас дома.</p>
+        </div>
+        <div class="family-grid">
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-brand footer-section">
+            <img src="assets/logo.svg" alt="LOGO">
+            <p>Энциклопедия<br>комнатных растений</p>
+        </div>
+        <div class="footer-nav footer-section">
+            <a href="">Главная</a>
+            <a href="catalog.html">Каталог растений</a>
+        </div>
+        <div class="footer-social footer-section">
+            <a href="">Instagram</a>
+            <a href="">ВКонтакте</a>
+        </div>
+        <div class="footer-credits footer-section">
+            <p>Разработка Кутови Софи</p>
+            <p>Дизайн Кутови Софи</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="site-search.js"></script>
+    <script src="nav-menu.js"></script>
+</body>
+</html>

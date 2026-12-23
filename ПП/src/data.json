@@ -1,0 +1,1892 @@
+{
+  "plants": [
+    {
+      "id": 1,
+      "name": "Монстера деликатесная",
+      "description": "Популярное декоративно-лиственное растение с крупными резными листьями.",
+      "familyId": 6,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "temperature": "18–27 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поливать после подсыхания верхних 2–3 см грунта. Обеспечить яркий рассеянный свет, рыхлый субстрат и опору для крупных побегов.",
+      "imageIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Сансевиерия трёхполосная",
+      "description": "Неприхотливое растение с плотными вертикальными листьями.",
+      "familyId": 33,
+      "careDifficultyId": 1,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 1,
+      "temperature": "16–30 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать только после полного просыхания грунта. Использовать рыхлую почву с хорошим дренажом и не оставлять воду в поддоне.",
+      "imageIds": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Фикус эластика",
+      "description": "Декоративное растение с крупными плотными листьями.",
+      "familyId": 35,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "temperature": "18–27 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поливать после подсыхания верхнего слоя почвы. Поставить в яркое место без полуденного солнца и периодически поворачивать горшок для равномерного роста.",
+      "imageIds": [
+        6
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Спатифиллум",
+      "description": "Комнатное растение с выразительными зелёными листьями и светлыми соцветиями.",
+      "familyId": 6,
+      "careDifficultyId": 2,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 3,
+      "temperature": "18–27 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поддерживать грунт слегка влажным, но не заболоченным. Размещать в полутени или при рассеянном свете; повышать влажность воздуха.",
+      "imageIds": [
+        7
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Хлорофитум хохлатый",
+      "description": "Неприхотливое растение с длинными узкими листьями, часто имеющими светлые полосы.",
+      "familyId": 33,
+      "careDifficultyId": 1,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "temperature": "16–27 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать после частичного подсыхания почвы. Обеспечить рассеянный свет и своевременно удалять сухие листья.",
+      "imageIds": [
+        8
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Эпипремнум золотистый",
+      "description": "Лиана с сердцевидными зелёными листьями.",
+      "familyId": 6,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        9
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поливать после подсыхания верхнего слоя грунта. Растение хорошо развивается при ярком рассеянном свете; длинным побегам можно дать опору."
+    },
+    {
+      "id": 7,
+      "name": "Филодендрон плющевидный",
+      "description": "Ампельная лиана с мягкими сердцевидными листьями.",
+      "familyId": 6,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        10
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Не допускать длительного пересыхания земляного кома. Обеспечить рассеянное освещение и при необходимости направлять побеги по опоре."
+    },
+    {
+      "id": 8,
+      "name": "Филодендрон краснеющий",
+      "description": "Декоративная лиана с крупными листьями.",
+      "familyId": 6,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        11
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поливать после подсыхания верхнего слоя почвы. Обеспечить яркий рассеянный свет, опору и периодическое удаление повреждённых листьев."
+    },
+    {
+      "id": 9,
+      "name": "Антуриум Андре",
+      "description": "Растение с яркими покрывалами соцветий.",
+      "familyId": 6,
+      "careDifficultyId": 3,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        12
+      ],
+      "temperature": "20–27 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поддерживать равномерную умеренную влажность субстрата и высокую влажность воздуха. Использовать рыхлую воздухопроницаемую смесь и защищать от прямого солнца."
+    },
+    {
+      "id": 10,
+      "name": "Аглаонема переменчивая",
+      "description": "Декоративно-лиственное растение с узорчатыми листьями.",
+      "familyId": 6,
+      "careDifficultyId": 1,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        13
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать после подсыхания верхней части грунта. Подходит рассеянный свет и полутень; избегать холодных сквозняков."
+    },
+    {
+      "id": 11,
+      "name": "Диффенбахия пятнистая",
+      "description": "Крупное растение с пёстрыми листьями.",
+      "familyId": 6,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поддерживать умеренную влажность грунта, не допуская застоя воды. Размещать при ярком рассеянном свете и беречь от резких перепадов температуры."
+    },
+    {
+      "id": 12,
+      "name": "Алоказия крупнокорневая",
+      "description": "Растение с крупными стреловидными листьями.",
+      "familyId": 6,
+      "careDifficultyId": 3,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–28 °C",
+      "humidity": "Высокая",
+      "careRecommendations": "Поливать регулярно после небольшого подсыхания верхнего слоя. Нужны тепло, высокая влажность воздуха, рыхлый субстрат и отсутствие холодных сквозняков."
+    },
+    {
+      "id": 13,
+      "name": "Сингониум ножколистный",
+      "description": "Лиана с листьями стреловидной формы.",
+      "familyId": 6,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поливать после подсыхания верхнего слоя грунта. Обеспечить рассеянный свет; побеги можно выращивать как ампельные или закреплять на опоре."
+    },
+    {
+      "id": 14,
+      "name": "Сциндапсус расписной",
+      "description": "Ампельная лиана с серебристыми пятнами на листьях.",
+      "familyId": 6,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поливать умеренно, когда верхняя часть субстрата подсохнет. Предпочитает яркий рассеянный свет; прямое солнце может повредить листья."
+    },
+    {
+      "id": 15,
+      "name": "Рафидофора четырёхсеменная",
+      "description": "Вьющаяся лиана с рассечёнными листьями.",
+      "familyId": 6,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поддерживать умеренную влажность субстрата и обеспечить опору для лазящих побегов. Размещать в ярком рассеянном свете."
+    },
+    {
+      "id": 16,
+      "name": "Каладиум двухцветный",
+      "description": "Растение с крупными декоративными листьями.",
+      "familyId": 6,
+      "careDifficultyId": 3,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "20–28 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "В период активного роста поддерживать грунт умеренно влажным. Обеспечить тепло и рассеянный свет; в период покоя полив значительно сократить."
+    },
+    {
+      "id": 17,
+      "name": "Антуриум хрустальный",
+      "description": "Растение с бархатистыми листьями и светлыми жилками.",
+      "familyId": 6,
+      "careDifficultyId": 3,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "20–27 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Использовать воздухопроницаемый субстрат для ароидных и поливать после подсыхания его верхнего слоя. Нужны высокая влажность воздуха и рассеянный свет."
+    },
+    {
+      "id": 18,
+      "name": "Монстера Адансона",
+      "description": "Лиана с ажурными листьями и отверстиями.",
+      "familyId": 6,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поливать после подсыхания верхних 2 см субстрата. Обеспечить яркий рассеянный свет и опору или подвесное размещение."
+    },
+    {
+      "id": 19,
+      "name": "Филодендрон славный",
+      "description": "Растение с крупными бархатистыми листьями.",
+      "familyId": 6,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Содержать в рыхлом субстрате, поддерживая умеренную влажность. Нужны тепло, рассеянный свет и повышенная влажность воздуха."
+    },
+    {
+      "id": 20,
+      "name": "Зантедеския эфиопская",
+      "description": "Растение с крупными листьями и белыми соцветиями.",
+      "familyId": 6,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "15–25 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Во время роста и цветения поддерживать грунт равномерно влажным, после окончания сезона постепенно сокращать полив. Предпочитает светлое место без жёсткого полуденного солнца."
+    },
+    {
+      "id": 21,
+      "name": "Алоэ вера",
+      "description": "Суккулент с мясистыми листьями, собранными в розетку.",
+      "familyId": 8,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–28 °C",
+      "humidity": "Низкая или обычная комнатная",
+      "careRecommendations": "Поливать редко, только после полного просыхания грунта. Обеспечить яркое освещение, несколько часов мягкого солнца и дренированный субстрат."
+    },
+    {
+      "id": 22,
+      "name": "Хавортиопсис полосатый",
+      "description": "Небольшой суккулент с полосатыми листьями.",
+      "familyId": 8,
+      "careDifficultyId": 1,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Давать почве полностью просохнуть между поливами. Подходит яркий рассеянный свет или мягкое утреннее солнце; избегать переувлажнения розетки."
+    },
+    {
+      "id": 23,
+      "name": "Гастерия двуцветная",
+      "description": "Суккулент с плотными пятнистыми листьями.",
+      "familyId": 8,
+      "careDifficultyId": 1,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать после полного просыхания субстрата. Размещать в светлом месте, защищая от холодной сырости и застоя воды."
+    },
+    {
+      "id": 24,
+      "name": "Эхеверия изящная",
+      "description": "Суккулент с компактной розеткой листьев.",
+      "familyId": 34,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Низкая или обычная комнатная",
+      "careRecommendations": "Обеспечить очень рыхлый минеральный субстрат и яркое освещение. Поливать только после полного просыхания почвы, не допуская попадания воды в розетку."
+    },
+    {
+      "id": 25,
+      "name": "Крассула овальная",
+      "description": "Суккулент с плотными овальными листьями.",
+      "familyId": 34,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Низкая или обычная комнатная",
+      "careRecommendations": "Поливать редко после просыхания грунта. Предпочитает яркий свет и хорошо дренированную почву; зимой полив сокращают."
+    },
+    {
+      "id": 26,
+      "name": "Каланхоэ Блоссфельда",
+      "description": "Цветущий суккулент с яркими соцветиями.",
+      "familyId": 34,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Низкая или обычная комнатная",
+      "careRecommendations": "Поливать после просыхания большей части субстрата. Для повторного цветения обеспечить яркий свет и удалять увядшие соцветия."
+    },
+    {
+      "id": 27,
+      "name": "Очиток Моргана",
+      "description": "Ампельный суккулент со свисающими побегами.",
+      "familyId": 34,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Низкая или обычная комнатная",
+      "careRecommendations": "Использовать рыхлый дренированный субстрат и поливать после его полного просыхания. Побеги лучше размещать в подвесном кашпо при ярком освещении."
+    },
+    {
+      "id": 28,
+      "name": "Эониум древовидный",
+      "description": "Суккулент с розетками листьев на побегах.",
+      "familyId": 34,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Низкая или обычная комнатная",
+      "careRecommendations": "Поливать после просыхания грунта; в период летнего покоя сокращать полив. Обеспечить яркое освещение и хорошую вентиляцию."
+    },
+    {
+      "id": 29,
+      "name": "Граптопеталум парагвайский",
+      "description": "Суккулент с сизыми розеточными листьями.",
+      "familyId": 34,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Низкая или обычная комнатная",
+      "careRecommendations": "Поливать редко после полного высыхания субстрата. Предпочитает яркое освещение и минеральную добавку в грунте; не мочить листья без необходимости."
+    },
+    {
+      "id": 30,
+      "name": "Пахифитум яйценосный",
+      "description": "Суккулент с округлыми мясистыми листьями.",
+      "familyId": 34,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Низкая или обычная комнатная",
+      "careRecommendations": "Содержать в рыхлой минеральной почве и поливать только после просыхания. Обеспечить яркий свет и защитить листья от механических повреждений."
+    },
+    {
+      "id": 31,
+      "name": "Котиледон округлый",
+      "description": "Суккулент с толстыми округлыми листьями.",
+      "familyId": 34,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Низкая или обычная комнатная",
+      "careRecommendations": "Поливать после полного просыхания субстрата. Нужны яркий свет, хороший дренаж и проветривание; зимой полив сокращают."
+    },
+    {
+      "id": 32,
+      "name": "Молочай Миля",
+      "description": "Суккулентный кустарник с колючими побегами.",
+      "familyId": 24,
+      "careDifficultyId": 2,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Давать грунту хорошо просохнуть между поливами. Обеспечить яркий свет и дренаж; в прохладный сезон поливать особенно осторожно."
+    },
+    {
+      "id": 33,
+      "name": "Молочай красивейший",
+      "description": "Декоративное растение с яркими прицветниками.",
+      "familyId": 24,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–24 °C",
+      "humidity": "Средняя",
+      "careRecommendations": "Поддерживать умеренную влажность грунта, не допуская полного пересыхания во время цветения. Обеспечить яркий рассеянный свет и стабильную температуру."
+    },
+    {
+      "id": 34,
+      "name": "Кротон пёстрый",
+      "description": "Растение с яркими разноцветными листьями.",
+      "familyId": 24,
+      "careDifficultyId": 3,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–26 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поддерживать умеренно влажный субстрат и повышенную влажность воздуха. Разместить в ярком рассеянном свете и защищать от сквозняков."
+    },
+    {
+      "id": 35,
+      "name": "Ятрофа подагрическая",
+      "description": "Суккулент с утолщённым стволом и резными листьями.",
+      "familyId": 24,
+      "careDifficultyId": 2,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–28 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать после полного или почти полного просыхания грунта. Обеспечить яркий свет и дренаж; в прохладный период полив уменьшить."
+    },
+    {
+      "id": 36,
+      "name": "Хойя мясистая",
+      "description": "Вьющаяся лиана с плотными листьями.",
+      "familyId": 19,
+      "careDifficultyId": 1,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "16–27 °C",
+      "humidity": "Обычная или умеренно повышенная",
+      "careRecommendations": "Поливать после подсыхания верхней части субстрата. Обеспечить яркий рассеянный свет; между поливами не оставлять воду в поддоне."
+    },
+    {
+      "id": 37,
+      "name": "Адениум тучный",
+      "description": "Суккулентный кустарник с утолщённым стволом.",
+      "familyId": 19,
+      "careDifficultyId": 2,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "20–30 °C",
+      "humidity": "Низкая или обычная комнатная",
+      "careRecommendations": "В период роста поливать после просыхания грунта, зимой почти не поливать. Нужны максимально светлое место, тепло и очень хороший дренаж."
+    },
+    {
+      "id": 38,
+      "name": "Мандевилла Сандера",
+      "description": "Цветущая лиана с крупными воронковидными цветками.",
+      "familyId": 19,
+      "careDifficultyId": 3,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "В период роста поливать регулярно после подсыхания верхнего слоя. Обеспечить яркое освещение, опору для побегов и повышенную влажность воздуха."
+    },
+    {
+      "id": 39,
+      "name": "Стефанотис обильноцветущий",
+      "description": "Вьющаяся лиана с ароматными белыми цветками.",
+      "familyId": 19,
+      "careDifficultyId": 3,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–25 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поддерживать умеренную влажность почвы и высокую влажность воздуха. Нужны яркий рассеянный свет, опора и защита от резкой смены места."
+    },
+    {
+      "id": 40,
+      "name": "Катарантус розовый",
+      "description": "Цветущее растение с яркими простыми цветками.",
+      "familyId": 19,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–28 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать после подсыхания верхнего слоя грунта. Обеспечить много света и регулярное удаление увядших цветков."
+    },
+    {
+      "id": 41,
+      "name": "Олеандр обыкновенный",
+      "description": "Цветущий кустарник с узкими листьями.",
+      "familyId": 19,
+      "careDifficultyId": 2,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "15–28 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "В период активного роста поливать умеренно и не допускать длительного пересыхания. Предпочитает открытое солнечное место и хорошее проветривание."
+    },
+    {
+      "id": 42,
+      "name": "Драцена окаймлённая",
+      "description": "Древовидное растение с узкими длинными листьями.",
+      "familyId": 33,
+      "careDifficultyId": 1,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать после подсыхания верхней части почвы. Обеспечить яркий рассеянный свет, дренаж и защиту от холодных сквозняков."
+    },
+    {
+      "id": 43,
+      "name": "Драцена душистая",
+      "description": "Декоративное растение с широкими листьями.",
+      "familyId": 33,
+      "careDifficultyId": 1,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Обычная или умеренно повышенная",
+      "careRecommendations": "Поливать умеренно после подсыхания грунта. Хорошо переносит полутень, но при рассеянном свете растёт активнее; не оставлять воду в поддоне."
+    },
+    {
+      "id": 44,
+      "name": "Аспарагус перистый",
+      "description": "Растение с тонкими ажурными побегами.",
+      "familyId": 33,
+      "careDifficultyId": 2,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "16–24 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поддерживать почву слегка влажной, не допуская полного пересыхания. Обеспечить рассеянный свет и повышенную влажность воздуха."
+    },
+    {
+      "id": 45,
+      "name": "Аспидистра высокая",
+      "description": "Теневыносливое растение с плотными листьями.",
+      "familyId": 33,
+      "careDifficultyId": 1,
+      "lightingLevelId": 3,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "10–25 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать после подсыхания верхнего слоя почвы. Подходит затенённое место; растение переносит прохладу и не любит переувлажнение."
+    },
+    {
+      "id": 46,
+      "name": "Нолина отогнутая",
+      "description": "Растение с утолщённым основанием ствола.",
+      "familyId": 33,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "16–27 °C",
+      "humidity": "Низкая или обычная комнатная",
+      "careRecommendations": "Поливать редко после просыхания грунта. Обеспечить яркий свет, широкий устойчивый горшок и хороший дренаж."
+    },
+    {
+      "id": 47,
+      "name": "Юкка гигантская",
+      "description": "Древовидное растение с жёсткими мечевидными листьями.",
+      "familyId": 33,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Давать субстрату хорошо просохнуть между поливами. Размещать в самом светлом месте, постепенно приучая растение к прямому солнцу."
+    },
+    {
+      "id": 48,
+      "name": "Агава королевы Виктории",
+      "description": "Компактный суккулент с плотной листовой розеткой.",
+      "familyId": 33,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "15–30 °C",
+      "humidity": "Низкая",
+      "careRecommendations": "Поливать редко, только после полного просыхания почвы. Нужны яркое солнце, минеральный дренажный субстрат и свободный отток воды."
+    },
+    {
+      "id": 49,
+      "name": "Агава смягчённая",
+      "description": "Суккулент с широкой розеткой гладких листьев.",
+      "familyId": 33,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "15–30 °C",
+      "humidity": "Низкая",
+      "careRecommendations": "Поливать после полного просыхания субстрата. Обеспечить хорошее освещение и дренаж; защищать листья от длительного переувлажнения."
+    },
+    {
+      "id": 50,
+      "name": "Пеларгония зональная",
+      "description": "Цветущее растение с округлыми листьями.",
+      "familyId": 13,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "14–25 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать после подсыхания верхней части почвы. Обеспечить прямое солнце или очень яркий свет; регулярно удалять увядшие соцветия."
+    },
+    {
+      "id": 51,
+      "name": "Пеларгония плющелистная",
+      "description": "Ампельное цветущее растение со свисающими побегами.",
+      "familyId": 13,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "14–25 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать умеренно после подсыхания верхнего слоя. Размещать на светлом месте, а длинные побеги выращивать в подвесном кашпо."
+    },
+    {
+      "id": 52,
+      "name": "Герань кроваво-красная",
+      "description": "Цветущее растение с рассечёнными листьями.",
+      "familyId": 13,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "10–22 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать умеренно, не допуская застоя воды. Предпочитает яркое освещение и более прохладное содержание зимой."
+    },
+    {
+      "id": 53,
+      "name": "Бегония королевская",
+      "description": "Декоративно-лиственное растение с узорчатыми листьями.",
+      "familyId": 9,
+      "careDifficultyId": 2,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–24 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поддерживать умеренную влажность грунта и повышенную влажность воздуха, не смачивая бархатистые листья. Размещать в полутени."
+    },
+    {
+      "id": 54,
+      "name": "Бегония пятнистая",
+      "description": "Растение с крупными листьями в светлую крапинку.",
+      "familyId": 9,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–25 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поливать после подсыхания верхнего слоя почвы. Нужны яркий рассеянный свет, хороший дренаж и повышенная влажность воздуха."
+    },
+    {
+      "id": 55,
+      "name": "Бегония вечноцветущая",
+      "description": "Компактное растение с продолжительным цветением.",
+      "familyId": 9,
+      "careDifficultyId": 1,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "16–25 °C",
+      "humidity": "Обычная или умеренно повышенная",
+      "careRecommendations": "Поливать регулярно после подсыхания верхнего слоя грунта. Обеспечить светлое место и удалять увядшие цветки для продолжительного цветения."
+    },
+    {
+      "id": 56,
+      "name": "Фиттония беложильчатая",
+      "description": "Низкое растение с контрастной сеткой жилок.",
+      "familyId": 2,
+      "careDifficultyId": 2,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "20–26 °C",
+      "humidity": "Высокая",
+      "careRecommendations": "Не допускать пересыхания земляного кома. Обеспечить рассеянный свет, тепло и высокую влажность воздуха; избегать прямого солнца."
+    },
+    {
+      "id": 57,
+      "name": "Афеландра оттопыренная",
+      "description": "Растение с крупными листьями и яркими соцветиями.",
+      "familyId": 2,
+      "careDifficultyId": 3,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–25 °C",
+      "humidity": "Высокая",
+      "careRecommendations": "Поддерживать субстрат равномерно влажным и высокую влажность воздуха. Размещать при ярком рассеянном свете и защищать от сквозняков."
+    },
+    {
+      "id": 58,
+      "name": "Гипоэстес листоколосый",
+      "description": "Компактное растение с пятнистыми листьями.",
+      "familyId": 2,
+      "careDifficultyId": 1,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–25 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поливать после небольшого подсыхания верхнего слоя. Для яркой окраски листьев обеспечить хорошее рассеянное освещение и прищипывать побеги."
+    },
+    {
+      "id": 59,
+      "name": "Ирезине Хербста",
+      "description": "Растение с яркой окраской листьев и побегов.",
+      "familyId": 3,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–26 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поливать после подсыхания верхнего слоя грунта. Для насыщенной окраски листьев нужно яркое рассеянное освещение и регулярная прищипка."
+    },
+    {
+      "id": 60,
+      "name": "Альтернантера зубчатая",
+      "description": "Декоративно-лиственное растение с цветными листьями.",
+      "familyId": 3,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–26 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поддерживать умеренную влажность почвы. Обеспечить яркий рассеянный свет и прищипывать побеги для формирования компактного куста."
+    },
+    {
+      "id": 61,
+      "name": "Традесканция зебрина",
+      "description": "Ампельное растение с полосатыми листьями.",
+      "familyId": 18,
+      "careDifficultyId": 1,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–25 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать после подсыхания верхнего слоя почвы. Обеспечить яркий рассеянный свет; для сохранения окраски не держать в глубокой тени."
+    },
+    {
+      "id": 62,
+      "name": "Традесканция приречная",
+      "description": "Быстрорастущее растение со стелющимися побегами.",
+      "familyId": 18,
+      "careDifficultyId": 1,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "16–25 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поддерживать умеренную влажность грунта. Растение переносит полутень, быстро разрастается и нуждается в периодической обрезке."
+    },
+    {
+      "id": 63,
+      "name": "Каллизия ползучая",
+      "description": "Миниатюрное ампельное растение с мелкими листьями.",
+      "familyId": 18,
+      "careDifficultyId": 1,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–25 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать после подсыхания верхней части субстрата. Подходит яркий рассеянный свет; длинные побеги можно выращивать ампельно."
+    },
+    {
+      "id": 64,
+      "name": "Каллизия душистая",
+      "description": "Растение с крупными мясистыми листьями.",
+      "familyId": 18,
+      "careDifficultyId": 1,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–25 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать умеренно, не допуская заболачивания почвы. Обеспечить яркий рассеянный свет и достаточно места для крупных листьев."
+    },
+    {
+      "id": 65,
+      "name": "Цианотис сомалийский",
+      "description": "Растение с опушёнными листьями и ползучими побегами.",
+      "familyId": 18,
+      "careDifficultyId": 1,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать редко после подсыхания почвы. Обеспечить яркое рассеянное освещение и хороший дренаж, не оставляя воду в поддоне."
+    },
+    {
+      "id": 66,
+      "name": "Маранта беложильчатая",
+      "description": "Растение с декоративными узорчатыми листьями.",
+      "familyId": 23,
+      "careDifficultyId": 3,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–26 °C",
+      "humidity": "Высокая",
+      "careRecommendations": "Поддерживать субстрат слегка влажным и высокую влажность воздуха. Размещать в полутени, использовать мягкую воду комнатной температуры."
+    },
+    {
+      "id": 67,
+      "name": "Геппертия орбифолия",
+      "description": "Растение с крупными округлыми полосатыми листьями.",
+      "familyId": 23,
+      "careDifficultyId": 3,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–26 °C",
+      "humidity": "Высокая",
+      "careRecommendations": "Поливать регулярно после подсыхания верхнего слоя, не допуская пересыхания. Нужны рассеянный свет, высокая влажность и защита от сквозняков."
+    },
+    {
+      "id": 68,
+      "name": "Геппертия Макоя",
+      "description": "Растение с узорчатыми листьями и пурпурной изнанкой.",
+      "familyId": 23,
+      "careDifficultyId": 3,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–26 °C",
+      "humidity": "Высокая",
+      "careRecommendations": "Поддерживать равномерную влажность почвы и высокую влажность воздуха. Обеспечить полутень и избегать холодной воды при поливе."
+    },
+    {
+      "id": 69,
+      "name": "Ктенанта Бурле-Маркса",
+      "description": "Растение с продолговатыми полосатыми листьями.",
+      "familyId": 23,
+      "careDifficultyId": 3,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–26 °C",
+      "humidity": "Высокая",
+      "careRecommendations": "Поливать после небольшого подсыхания верхнего слоя грунта. Нужны рассеянный свет и стабильная влажность воздуха без холодных сквозняков."
+    },
+    {
+      "id": 70,
+      "name": "Строманта кроваво-красная",
+      "description": "Декоративно-лиственное растение с окрашенной изнанкой листьев.",
+      "familyId": 23,
+      "careDifficultyId": 3,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–26 °C",
+      "humidity": "Высокая",
+      "careRecommendations": "Не допускать полного пересыхания субстрата. Обеспечить тепло, полутень и высокую влажность воздуха; поливать мягкой водой."
+    },
+    {
+      "id": 71,
+      "name": "Шеффлера древовидная",
+      "description": "Кустарник с пальчато-сложными листьями.",
+      "familyId": 5,
+      "careDifficultyId": 1,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "16–27 °C",
+      "humidity": "Обычная или повышенная",
+      "careRecommendations": "Поливать после подсыхания верхней части грунта. Обеспечить яркий рассеянный свет и периодически поворачивать горшок для равномерной кроны."
+    },
+    {
+      "id": 72,
+      "name": "Полисциас кустарниковый",
+      "description": "Декоративный кустарник с ажурной листвой.",
+      "familyId": 5,
+      "careDifficultyId": 3,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–25 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поддерживать умеренную влажность почвы и повышенную влажность воздуха. Размещать при ярком рассеянном свете и защищать от пересушивания."
+    },
+    {
+      "id": 73,
+      "name": "Плющ обыкновенный",
+      "description": "Вьющаяся лиана с лопастными листьями.",
+      "familyId": 5,
+      "careDifficultyId": 2,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "10–22 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поливать после подсыхания верхнего слоя почвы. Предпочитает прохладное светлое место; побеги можно направлять по опоре."
+    },
+    {
+      "id": 74,
+      "name": "Фатсия японская",
+      "description": "Кустарник с крупными пальчатыми листьями.",
+      "familyId": 5,
+      "careDifficultyId": 2,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "12–23 °C",
+      "humidity": "Средняя",
+      "careRecommendations": "Поливать умеренно, не допуская застоя воды. Подходит светлое место с рассеянным освещением и прохладное содержание зимой."
+    },
+    {
+      "id": 75,
+      "name": "Плерандра изящнейшая",
+      "description": "Декоративное растение с узкими рассечёнными листьями.",
+      "familyId": 5,
+      "careDifficultyId": 3,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–25 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поддерживать умеренно влажный субстрат и повышенную влажность воздуха. Нужны яркий рассеянный свет и защита от резких перепадов условий."
+    },
+    {
+      "id": 76,
+      "name": "Гузмания язычковая",
+      "description": "Эпифитное растение с ярким прицветником.",
+      "familyId": 10,
+      "careDifficultyId": 2,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поливать мягкой водой, поддерживая небольшое количество воды в листовой розетке и умеренную влажность субстрата. Нужны тепло и рассеянный свет."
+    },
+    {
+      "id": 77,
+      "name": "Тилландсия ионанта",
+      "description": "Эпифитное растение с компактной листовой розеткой.",
+      "familyId": 10,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Увлажнять листья опрыскиванием или кратковременным замачиванием, затем давать растению полностью просохнуть. Нужны яркий рассеянный свет и вентиляция."
+    },
+    {
+      "id": 78,
+      "name": "Вриезия блестящая",
+      "description": "Эпифит с ярким колосовидным соцветием.",
+      "familyId": 10,
+      "careDifficultyId": 2,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поддерживать влажность субстрата и периодически увлажнять листовую розетку мягкой водой. Размещать в тепле при рассеянном свете."
+    },
+    {
+      "id": 79,
+      "name": "Эхмея полосатая",
+      "description": "Бромелиевое растение с серебристыми листьями.",
+      "familyId": 10,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поливать умеренно и при необходимости увлажнять центральную розетку. Обеспечить яркий рассеянный свет и хорошую циркуляцию воздуха."
+    },
+    {
+      "id": 80,
+      "name": "Неорегелия Каролины",
+      "description": "Растение с розеткой ярко окрашенных листьев.",
+      "familyId": 10,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поддерживать умеренную влажность субстрата и при необходимости немного воды в центральной розетке. Нужны тепло и яркий рассеянный свет."
+    },
+    {
+      "id": 81,
+      "name": "Фаленопсис приятный",
+      "description": "Орхидея с крупными светлыми цветками.",
+      "familyId": 26,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–28 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поливать после просыхания субстрата, ориентируясь на состояние корней. Использовать кору для орхидей, яркий рассеянный свет и хорошую вентиляцию."
+    },
+    {
+      "id": 82,
+      "name": "Дендробиум благородный",
+      "description": "Орхидея с цветками вдоль побегов.",
+      "familyId": 26,
+      "careDifficultyId": 3,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "15–28 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "В период роста поливать после частичного просыхания субстрата, а зимой сократить полив и обеспечить более прохладный период покоя."
+    },
+    {
+      "id": 83,
+      "name": "Каттлея губастая",
+      "description": "Орхидея с крупными выразительными цветками.",
+      "familyId": 26,
+      "careDifficultyId": 3,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–28 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поливать после подсыхания субстрата, не оставляя корни в воде. Обеспечить яркий рассеянный свет, вентиляцию и период покоя после роста."
+    },
+    {
+      "id": 84,
+      "name": "Онцидиум извилистый",
+      "description": "Орхидея с многочисленными небольшими цветками.",
+      "familyId": 26,
+      "careDifficultyId": 3,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поддерживать умеренную влажность субстрата в период роста и давать ему подсыхать между поливами. Обеспечить яркий рассеянный свет."
+    },
+    {
+      "id": 85,
+      "name": "Башмачок замечательный",
+      "description": "Орхидея с характерной цветочной губой.",
+      "familyId": 26,
+      "careDifficultyId": 3,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "16–25 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Не допускать полного пересыхания субстрата; использовать кору с влагоёмкими добавками. Содержать в прохладном месте с рассеянным светом."
+    },
+    {
+      "id": 86,
+      "name": "Цимбидиум Геринга",
+      "description": "Орхидея с узкими листьями и ароматными цветками.",
+      "familyId": 26,
+      "careDifficultyId": 3,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "10–24 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Обеспечить яркий рассеянный свет и более прохладное содержание в период покоя. Во время роста поливать умеренно, не допуская застоя воды."
+    },
+    {
+      "id": 87,
+      "name": "Хамедорея изящная",
+      "description": "Компактная пальма с тонкими стволиками.",
+      "familyId": 27,
+      "careDifficultyId": 1,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поливать после подсыхания верхнего слоя грунта. Предпочитает полутень, повышенную влажность воздуха и защиту от прямого солнца."
+    },
+    {
+      "id": 88,
+      "name": "Дипсис желтоватый",
+      "description": "Многоствольная пальма с перистыми листьями.",
+      "familyId": 27,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поддерживать умеренную влажность субстрата и повышенную влажность воздуха. Обеспечить яркий рассеянный свет и не допускать пересыхания корней."
+    },
+    {
+      "id": 89,
+      "name": "Ховея Форстера",
+      "description": "Пальма с длинными дуговидными листьями.",
+      "familyId": 27,
+      "careDifficultyId": 2,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "16–25 °C",
+      "humidity": "Обычная или повышенная",
+      "careRecommendations": "Поливать после подсыхания верхней части почвы. Подходит рассеянный свет или полутень; избегать сухого горячего воздуха."
+    },
+    {
+      "id": 90,
+      "name": "Рапис высокий",
+      "description": "Пальма с веерными рассечёнными листьями.",
+      "familyId": 27,
+      "careDifficultyId": 1,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "16–25 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать умеренно после подсыхания верхнего слоя. Растение переносит полутень и предпочитает стабильные условия без переувлажнения."
+    },
+    {
+      "id": 91,
+      "name": "Ливистона китайская",
+      "description": "Пальма с веерными листьями.",
+      "familyId": 27,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поддерживать умеренно влажный грунт и повышенную влажность воздуха. Обеспечить яркое рассеянное освещение и свободный сток воды."
+    },
+    {
+      "id": 92,
+      "name": "Лимон",
+      "description": "Цитрусовое деревце с ароматными цветками и плодами.",
+      "familyId": 32,
+      "careDifficultyId": 3,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "16–27 °C",
+      "humidity": "Средняя",
+      "careRecommendations": "Обеспечить максимально светлое место и регулярный полив после подсыхания верхнего слоя грунта. В период роста подкармливать удобрением для цитрусовых."
+    },
+    {
+      "id": 93,
+      "name": "Мандарин",
+      "description": "Цитрусовое деревце с ароматными плодами.",
+      "familyId": 32,
+      "careDifficultyId": 3,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "16–27 °C",
+      "humidity": "Средняя",
+      "careRecommendations": "Поливать после подсыхания верхней части почвы, не допуская длительной засухи. Нужны прямое солнце, дренаж и прохладная зимовка."
+    },
+    {
+      "id": 94,
+      "name": "Муррайя метельчатая",
+      "description": "Цветущий кустарник с ароматными белыми цветками.",
+      "familyId": 32,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–25 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поддерживать умеренную влажность почвы. Обеспечить яркий рассеянный свет, регулярное проветривание и обрезку для формирования кроны."
+    },
+    {
+      "id": 95,
+      "name": "Гибискус китайский",
+      "description": "Цветущий кустарник с крупными яркими цветками.",
+      "familyId": 22,
+      "careDifficultyId": 2,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–27 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поливать регулярно после подсыхания верхнего слоя грунта. Для цветения нужны прямое солнце или очень яркий свет и подкормки в период роста."
+    },
+    {
+      "id": 96,
+      "name": "Абутилон расписной",
+      "description": "Кустарник с кленовидными листьями и колокольчатыми цветками.",
+      "familyId": 22,
+      "careDifficultyId": 2,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "16–25 °C",
+      "humidity": "Средняя",
+      "careRecommendations": "Поддерживать умеренную влажность почвы и обеспечить светлое место. Прищипывать побеги для формирования густой кроны."
+    },
+    {
+      "id": 97,
+      "name": "Лаванда узколистная",
+      "description": "Ароматное растение с узкими листьями и соцветиями.",
+      "familyId": 36,
+      "careDifficultyId": 2,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "10–24 °C",
+      "humidity": "Низкая или обычная комнатная",
+      "careRecommendations": "Поливать редко после подсыхания большей части грунта. Обеспечить прямое солнце, рыхлую почву и хорошее проветривание."
+    },
+    {
+      "id": 98,
+      "name": "Плектрантус мутовчатый",
+      "description": "Ампельное растение с округлыми листьями.",
+      "familyId": 36,
+      "careDifficultyId": 1,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "16–25 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Поливать после подсыхания верхнего слоя почвы. Предпочитает рассеянный свет и прищипку побегов для формирования пышной формы."
+    },
+    {
+      "id": 99,
+      "name": "Колеус шлемниковидный",
+      "description": "Растение с яркими декоративными листьями.",
+      "familyId": 36,
+      "careDifficultyId": 1,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–25 °C",
+      "humidity": "Средняя или повышенная",
+      "careRecommendations": "Поддерживать грунт слегка влажным, не допуская застоя воды. Обеспечить яркий рассеянный свет и регулярно прищипывать верхушки."
+    },
+    {
+      "id": 100,
+      "name": "Шалфей лекарственный",
+      "description": "Ароматное растение с серо-зелёными листьями.",
+      "familyId": 36,
+      "careDifficultyId": 1,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "12–25 °C",
+      "humidity": "Низкая или обычная комнатная",
+      "careRecommendations": "Поливать умеренно или редко после подсыхания почвы. Обеспечить прямое солнце, лёгкий дренированный грунт и хорошее проветривание."
+    },
+    {
+      "id": 101,
+      "name": "Розмарин лекарственный",
+      "description": "Ароматный вечнозелёный кустарник.",
+      "familyId": 36,
+      "careDifficultyId": 2,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 1,
+      "imageIds": [
+        1
+      ],
+      "temperature": "12–25 °C",
+      "humidity": "Низкая или обычная комнатная",
+      "careRecommendations": "Поливать редко после подсыхания грунта. Нужны прямое солнце, рыхлая почва и отсутствие застоя воды у корней."
+    },
+    {
+      "id": 102,
+      "name": "Камнеломка плетеносная",
+      "description": "Ампельное растение с округлыми опушёнными листьями.",
+      "familyId": 17,
+      "careDifficultyId": 1,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "12–22 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Поддерживать умеренную влажность почвы и прохладное содержание. Размещать в полутени, защищая от жаркого прямого солнца."
+    },
+    {
+      "id": 103,
+      "name": "Гортензия крупнолистная",
+      "description": "Цветущий кустарник с крупными шаровидными соцветиями.",
+      "familyId": 14,
+      "careDifficultyId": 3,
+      "lightingLevelId": 1,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "15–23 °C",
+      "humidity": "Повышенная",
+      "careRecommendations": "Не допускать пересыхания земляного кома; в период роста поливать регулярно. Предпочитает полутень, повышенную влажность и прохладную зимовку."
+    },
+    {
+      "id": 104,
+      "name": "Бугенвиллея голая",
+      "description": "Цветущая лиана с яркими прицветниками.",
+      "familyId": 25,
+      "careDifficultyId": 2,
+      "lightingLevelId": 4,
+      "wateringRegimeId": 2,
+      "imageIds": [
+        1
+      ],
+      "temperature": "18–30 °C",
+      "humidity": "Обычная комнатная",
+      "careRecommendations": "Для обильного цветения обеспечить прямое солнце. Поливать после подсыхания верхнего слоя почвы и сокращать полив в прохладный сезон."
+    },
+    {
+      "id": 105,
+      "name": "Росянка капская",
+      "description": "Насекомоядное растение с липкими листьями.",
+      "familyId": 31,
+      "careDifficultyId": 3,
+      "lightingLevelId": 2,
+      "wateringRegimeId": 3,
+      "imageIds": [
+        1
+      ],
+      "temperature": "15–25 °C",
+      "humidity": "Высокая",
+      "careRecommendations": "Использовать бедный питательными веществами кислый субстрат и только дождевую, дистиллированную или деминерализованную воду. Поддерживать субстрат влажным и обеспечить яркий свет."
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "path": "assets/plants/monstera-deliciosa.png",
+      "priority": 1
+    },
+    {
+      "id": 2,
+      "path": "assets/plants/monstera-deliciosa-2.png"
+    },
+    {
+      "id": 3,
+      "path": "assets/plants/dracaena-trifasciata.png",
+      "priority": 1
+    },
+    {
+      "id": 4,
+      "path": "assets/plants/dracaena-trifasciata-2.png"
+    },
+    {
+      "id": 5,
+      "path": "assets/plants/dracaena-trifasciata-3.png"
+    },
+    {
+      "id": 6,
+      "path": "assets/plants/ficus-elastica.png",
+      "priority": 1
+    },
+    {
+      "id": 7,
+      "path": "assets/plants/spathiphyllum.png",
+      "priority": 1
+    },
+    {
+      "id": 8,
+      "path": "assets/plants/spider-plant.png",
+      "priority": 1
+    },
+    {
+      "id": 9,
+      "path": "assets/plants/epipremnum-aureum.png",
+      "priority": 1
+    },
+    {
+      "id": 10,
+      "path": "assets/plants/heartleaf-philodendron.png",
+      "priority": 1
+    },
+    {
+      "id": 11,
+      "path": "assets/plants/philodendron-erubescens.png",
+      "priority": 1
+    },
+    {
+      "id": 12,
+      "path": "assets/plants/anthurium-andraeanum.png",
+      "priority": 1
+    }
+    ,
+    {
+      "id": 13,
+      "path": "assets/plants/philippine-evergreen.png",
+      "priority": 1
+    }
+  ],
+  "careDifficulties": [
+    {
+      "id": 1,
+      "name": "Низкая",
+      "description": "Подходит для начинающих; не требует сложного ухода."
+    },
+    {
+      "id": 2,
+      "name": "Средняя",
+      "description": "Требует соблюдения основных рекомендаций по уходу."
+    },
+    {
+      "id": 3,
+      "name": "Высокая",
+      "description": "Требует внимательного контроля условий содержания."
+    }
+  ],
+  "lightingLevels": [
+    {
+      "id": 1,
+      "name": "Полутень",
+      "description": "Место с рассеянным светом без прямого солнца."
+    },
+    {
+      "id": 2,
+      "name": "Яркий рассеянный свет",
+      "description": "Хорошо освещённое место без длительного воздействия прямых солнечных лучей."
+    },
+    {
+      "id": 3,
+      "name": "Тень",
+      "description": "Место с небольшим количеством естественного света."
+    },
+    {
+      "id": 4,
+      "name": "Прямой солнечный свет",
+      "description": "Место с прямым попаданием солнечных лучей; подходит не всем растениям."
+    }
+  ],
+  "wateringRegimes": [
+    {
+      "id": 1,
+      "name": "Редкий",
+      "description": "Полив после полного или почти полного просыхания грунта."
+    },
+    {
+      "id": 2,
+      "name": "Умеренный",
+      "description": "Полив после подсыхания верхнего слоя грунта."
+    },
+    {
+      "id": 3,
+      "name": "Частый",
+      "description": "Более регулярный полив с контролем влажности почвы."
+    }
+  ],
+  "plantFamilies": [
+    {
+      "id": 1,
+      "name": "Агавовые",
+      "description": "Суккулентные"
+    },
+    {
+      "id": 2,
+      "name": "Акантовые",
+      "description": "Пестролистные"
+    },
+    {
+      "id": 3,
+      "name": "Амарантовые",
+      "description": "Ярколистные"
+    },
+    {
+      "id": 4,
+      "name": "Амариллисовые",
+      "description": "Луковичные"
+    },
+    {
+      "id": 5,
+      "name": "Аралиевые",
+      "description": "Древовидные"
+    },
+    {
+      "id": 6,
+      "name": "Ароидные",
+      "description": "Початочные"
+    },
+    {
+      "id": 7,
+      "name": "Астровые",
+      "description": "Корзинчатые"
+    },
+    {
+      "id": 8,
+      "name": "Асфоделовые",
+      "description": "Розеточные"
+    },
+    {
+      "id": 9,
+      "name": "Бегониевые",
+      "description": "Асимметричные"
+    },
+    {
+      "id": 10,
+      "name": "Бромелиевые",
+      "description": "Эпифитные"
+    },
+    {
+      "id": 11,
+      "name": "Вересковые",
+      "description": "Кислолюбивые"
+    },
+    {
+      "id": 12,
+      "name": "Виноградовые",
+      "description": "Лазающие"
+    },
+    {
+      "id": 13,
+      "name": "Гераниевые",
+      "description": "Ароматные"
+    },
+    {
+      "id": 14,
+      "name": "Гортензиевые",
+      "description": "Шаровидные"
+    },
+    {
+      "id": 15,
+      "name": "Ирисовые",
+      "description": "Корневищные"
+    },
+    {
+      "id": 16,
+      "name": "Кактусовые",
+      "description": "Колючие"
+    },
+    {
+      "id": 17,
+      "name": "Камнеломковые",
+      "description": "Ампельные"
+    },
+    {
+      "id": 18,
+      "name": "Коммелиновые",
+      "description": "Ползучие"
+    },
+    {
+      "id": 19,
+      "name": "Кутровые",
+      "description": "Млечные"
+    },
+    {
+      "id": 20,
+      "name": "Лотосовые",
+      "description": "Водные"
+    },
+    {
+      "id": 21,
+      "name": "Лютиковые",
+      "description": "Ядовитые"
+    },
+    {
+      "id": 22,
+      "name": "Мальвовые",
+      "description": "Крупноцветковые"
+    },
+    {
+      "id": 23,
+      "name": "Марантовые",
+      "description": "Молитвенные"
+    },
+    {
+      "id": 24,
+      "name": "Молочайные",
+      "description": "Латексные"
+    },
+    {
+      "id": 25,
+      "name": "Никтагиновые",
+      "description": "Прицветниковые"
+    },
+    {
+      "id": 26,
+      "name": "Орхидные",
+      "description": "Воздушные"
+    },
+    {
+      "id": 27,
+      "name": "Пальмовые",
+      "description": "Перистые"
+    },
+    {
+      "id": 28,
+      "name": "Пионовые",
+      "description": "Пышные"
+    },
+    {
+      "id": 29,
+      "name": "Подорожниковые",
+      "description": "Травянистые"
+    },
+    {
+      "id": 30,
+      "name": "Розоцветные",
+      "description": "Плодовые"
+    },
+    {
+      "id": 31,
+      "name": "Росянковые",
+      "description": "Хищные"
+    },
+    {
+      "id": 32,
+      "name": "Рутовые",
+      "description": "Цитрусовые"
+    },
+    {
+      "id": 33,
+      "name": "Спаржевые",
+      "description": "Игольчатые"
+    },
+    {
+      "id": 34,
+      "name": "Толстянковые",
+      "description": "Мясистые"
+    },
+    {
+      "id": 35,
+      "name": "Тутовые",
+      "description": "Млечные"
+    },
+    {
+      "id": 36,
+      "name": "Яснотковые",
+      "description": "Пряные"
+    }
+  ],
+  "admins": [
+    {
+      "id": 1,
+      "login": "admin",
+      "passwordHash": "TBA"
+    }
+  ]
+}

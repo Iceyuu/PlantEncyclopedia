@@ -1,0 +1,346 @@
+.plant-section {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: calc(100vh - 196px);
+    height: fit-content;
+    align-items: flex-start;
+    padding: 26px 90px 40px;
+    gap: 20px;
+    background-color: #fffffa;
+}
+
+.plant-back-link {
+    display: flex;
+    flex-direction: row;
+    width: fit-content;
+    min-height: 34px;
+    height: fit-content;
+    justify-content: left;
+    align-items: center;
+    gap: 8px;
+}
+
+.plant-back-link img {
+    width: 20px;
+    height: 20px;
+}
+
+.plant-back-link p {
+    font-family: 'Montserrat', 'Montserrat-fallback', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    line-height: 20px;
+    color: #227747;
+}
+
+.plant-main-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 48px;
+    width: 100%;
+    height: fit-content;
+}
+
+.plant-main-wrapper img {
+    border-radius: 16px;
+    aspect-ratio: 1/1;
+    height: 500px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.plant-about-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    flex: 1;
+    height: fit-content;
+}
+
+.plant-text-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    width: 100%;
+    height: fit-content;
+}
+
+.plant-text-header h6 {
+    font-family: 'Montserrat', 'Montserrat-fallback', sans-serif;
+    font-weight: 600;
+    font-size: 10px;
+    line-height: 15px;
+    color: #227747;
+}
+
+.plant-text-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    font-size: 65px;
+    line-height: 68px;
+    color: #183B29;
+}
+
+.plant-about-wrapper p {
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 23px;
+    color: #4D6151;
+}
+
+.plant-characteristics-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: fit-content;
+    align-items: center;
+    background-color: #D2DECD;
+    border: 1px solid #D2DECD;
+    border-radius: 12px;
+    gap: 1px;
+    overflow: hidden;
+}
+
+.plant-characteristics {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: fit-content;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    gap: 15px;
+    background: #F6F8EF;
+}
+
+.plant-characteristics p {
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #4D6151;
+}
+
+.--characteristic-value {
+    min-width: 60px;
+    font-weight: 600;
+    color: #183B29;
+    text-align: right;
+}
+
+.plant-care-guide {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+    width: 100%;
+    height: fit-content;
+}
+
+.plant-care-guide h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 34px;
+    color: #183B29;
+}
+
+.plant-care-guide p {
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: #4D6151;
+}
+
+.pg-lock {
+    overflow: hidden;
+}
+
+#plant-image.is-zoomable {
+    cursor: zoom-in;
+}
+
+.pg-overlay,
+.pg-overlay * {
+    box-sizing: border-box;
+}
+
+.pg-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba(12, 20, 15, .72);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    animation: pg-fade .2s ease;
+}
+
+.pg-overlay .pg-window {
+    position: relative;
+    max-width: 100%;
+    padding: 12px;
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .45);
+    animation: pg-pop .28s cubic-bezier(.2, .8, .2, 1);
+}
+
+.pg-overlay .pg-img {
+    display: block;
+    width: auto;
+    height: auto;
+    min-width: 260px;
+    max-width: min(88vw, 960px);
+    max-height: 72vh;
+    margin: 0;
+    border-radius: 14px;
+    object-fit: contain;
+    background: #f1f4ef;
+    transition: opacity .25s ease;
+}
+
+.pg-overlay .pg-img.is-changing {
+    opacity: 0;
+}
+
+.pg-overlay .pg-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 8px 2px;
+    font: 400 14px/1.4 Montserrat, sans-serif;
+    color: #2b2b2b;
+}
+
+.pg-overlay .pg-counter {
+    color: #7a7f78;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.pg-overlay button {
+    appearance: none;
+    display: grid;
+    place-items: center;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    color: #1b1b1b;
+    background: rgba(255, 255, 255, .92);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .22);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform .15s ease, background .15s ease, color .15s ease;
+}
+
+.pg-overlay button[hidden],
+.pg-overlay [hidden] {
+    display: none;
+}
+
+.pg-overlay button:hover {
+    background: #1f6f45;
+    color: #fff;
+}
+
+.pg-overlay button:focus-visible {
+    outline: 3px solid #1f6f45;
+    outline-offset: 2px;
+}
+
+.pg-overlay .pg-arrow {
+    position: absolute;
+    top: calc(50% - 28px);
+    width: 46px;
+    height: 46px;
+}
+
+.pg-overlay .pg-arrow:hover {
+    transform: scale(1.08);
+}
+
+.pg-overlay .pg-prev {
+    left: 24px;
+}
+
+.pg-overlay .pg-next {
+    right: 24px;
+}
+
+.pg-overlay .pg-close {
+    position: absolute;
+    top: -14px;
+    right: -14px;
+    width: 40px;
+    height: 40px;
+    z-index: 2;
+}
+
+@keyframes pg-fade {
+    from {
+        opacity: 0;
+    }
+}
+
+@keyframes pg-pop {
+    from {
+        opacity: 0;
+        transform: scale(.96) translateY(8px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pg-overlay,
+    .pg-overlay .pg-window {
+        animation: none;
+    }
+
+    .pg-overlay .pg-img,
+    .pg-overlay button {
+        transition: none;
+    }
+}
+
+@media screen and (width <= 425px) {
+    .section {
+        padding: 20px 15px;
+    }
+    .plant-section{
+        gap: 15px;
+    }
+    .plant-main-wrapper{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .plant-main-wrapper img{
+        width: 100%;
+        height: 300px;
+    }
+    .plant-about-wrapper{
+        gap: 15px;
+    }
+    .plant-about-wrapper p{
+        font-size: 13px;
+    }
+    #plant-name{
+        font-size: 35px;
+        line-height: 30px;
+    }
+    .plant-care-guide h3{
+        font-size: 30px;
+    }
+    .pg-window{
+        max-width: none !important;
+    }
+}

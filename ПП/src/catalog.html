@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantpedia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="catalog.css">
+</head>
+<body>
+    <header>
+        <div class="nav-brand">
+            <img class="nav-logo" src="assets/logo.svg" alt="LOGO">
+            <p class="nav-title">Энциклопедия<br>комнатных растений</p>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li class="nav-link"><a href="index.html">Главная</a></li>
+                <li class="nav-link active"><a>Каталог растений</a></li>
+            </ul>
+        </nav>
+        <div class="nav-search">
+            <div class="true-nav-search">
+                <img src="assets/search.svg" alt="SEARCH">
+                <input placeholder="Поиск по сайту" type="text">
+            </div>
+        </div>
+        <button class="nav-burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+    <i class="burger-line"></i>
+    <i class="burger-line"></i>
+    <i class="burger-line"></i>
+</button>
+    </header>
+
+    <div class="catalog-section section">
+        <h6>БОТАНИЧЕСКИЙ СПРАВОЧНИК</h6>
+        <h1>Каталог растений</h1>
+        <p>Найдите растение по названию или подберите вид под условия вашего дома.</p>
+    </div>
+
+    <div class="search-section section">
+        <div class="search-section-header">
+            <div class="search-bar-wrapper">
+                <img src="assets/search.svg" alt="SEARCH">
+                <input id="plant-search" placeholder="Поиск по названию" type="text" autocomplete="off">
+            </div>
+            <button class="search-section-button" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-menu">
+                <img src="assets/parameter-icon.svg" alt="">
+                <p>Фильтры</p>
+            </button>
+            <div class="filter-menu" id="filter-menu" hidden>
+                <div id="filter-groups"></div>
+                <button class="filter-reset" id="filter-reset" type="button">Сбросить фильтры</button>
+            </div>
+        </div>
+        <h2 id="results-title" aria-live="polite">Все растения</h2>
+        <div class="search-content-grid" id="plant-grid"></div>
+    </div>
+
+    <footer>
+        <div class="footer-brand footer-section">
+            <img src="assets/logo.svg" alt="LOGO">
+            <p>Энциклопедия<br>комнатных растений</p>
+        </div>
+        <div class="footer-nav footer-section">
+            <a href="">Главная</a>
+            <a href="catalog.html">Каталог растений</a>
+        </div>
+        <div class="footer-social footer-section">
+            <a href="">Instagram</a>
+            <a href="">ВКонтакте</a>
+        </div>
+        <div class="footer-credits footer-section">
+            <p>Разработка Кутови Софи</p>
+            <p>Дизайн Кутови Софи</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="catalog.js"></script>
+    <script src="site-search.js"></script>
+    <script src="nav-menu.js"></script>
+</body>
+</html>

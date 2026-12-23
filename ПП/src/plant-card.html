@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantpedia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="plant-card.css">
+</head>
+<body>
+    <header>
+        <div class="nav-brand">
+            <img class="nav-logo" src="assets/logo.svg" alt="LOGO">
+            <p class="nav-title">Энциклопедия<br>комнатных растений</p>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li class="nav-link"><a href="index.html">Главная</a></li>
+                <li class="nav-link"><a href="catalog.html">Каталог растений</a></li>
+            </ul>
+        </nav>
+        <div class="nav-search">
+            <div class="true-nav-search">
+                <img src="assets/search.svg" alt="SEARCH">
+                <input placeholder="Поиск по сайту" type="text">
+            </div>
+        </div>
+        <button class="nav-burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+    <i class="burger-line"></i>
+    <i class="burger-line"></i>
+    <i class="burger-line"></i>
+</button>
+    </header>
+
+    <div id="blur-cover">
+        <div id="pop-up">
+            
+        </div>
+    </div>
+
+    <div class="plant-section section">
+        <a class="plant-back-link" href="catalog.html">
+            <img src="assets/chevronleft.svg" alt="CHEVRON POINTING LEFT">
+            <p>К каталогу</p>
+        </a>
+        <div class="plant-main-wrapper" id="plant-main">
+            <img id="plant-image" src="" alt="">
+            <div class="plant-about-wrapper">
+                <div class="plant-text-header">
+                    <h6 id="plant-family-label"></h6>
+                    <h2 id="plant-name">Загрузка…</h2>
+                </div>
+                <p id="plant-description"></p>
+                <div class="plant-characteristics-wrapper">
+                    <div class="plant-characteristics">
+                        <p>Семейство</p>
+                        <p class="--characteristic-value" id="plant-family"></p>
+                    </div>
+                    <div class="plant-characteristics">
+                        <p>Уровень освещения</p>
+                        <p class="--characteristic-value" id="plant-lighting"></p>
+                    </div>
+                    <div class="plant-characteristics">
+                        <p>Режим полива</p>
+                        <p class="--characteristic-value" id="plant-watering"></p>
+                    </div>
+                    <div class="plant-characteristics">
+                        <p>Сложность ухода</p>
+                        <p class="--characteristic-value" id="plant-difficulty"></p>
+                    </div>
+                    <div class="plant-characteristics">
+                        <p>Температурные требования</p>
+                        <p class="--characteristic-value" id="plant-temperature"></p>
+                    </div>
+                    <div class="plant-characteristics">
+                        <p>Влажность воздуха</p>
+                        <p class="--characteristic-value" id="plant-humidity"></p>
+                    </div>
+                </div>
+                <div class="plant-care-guide">
+                    <h3>Как ухаживать</h3>
+                    <p id="plant-care"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-brand footer-section">
+            <img src="assets/logo.svg" alt="LOGO">
+            <p>Энциклопедия<br>комнатных растений</p>
+        </div>
+        <div class="footer-nav footer-section">
+            <a href="">Главная</a>
+            <a href="catalog.html">Каталог растений</a>
+        </div>
+        <div class="footer-social footer-section">
+            <a href="">Instagram</a>
+            <a href="">ВКонтакте</a>
+        </div>
+        <div class="footer-credits footer-section">
+            <p>Разработка Кутови Софи</p>
+            <p>Дизайн Кутови Софи</p>
+        </div>
+    </footer>
+    <script src="plant-card.js"></script>
+    <script src="site-search.js"></script>
+    <script src="nav-menu.js"></script>
+</body>
+</html>
